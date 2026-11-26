@@ -1,0 +1,118 @@
+/* DevLab Tag Dock: admin styles. Scoped to .devlab-hfs-wrap. */
+
+.devlab-hfs-layout {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) 300px;
+	gap: 24px;
+	align-items: start;
+	max-width: 1180px;
+}
+
+@media (max-width: 1100px) {
+	.devlab-hfs-layout {
+		grid-template-columns: minmax(0, 1fr);
+	}
+}
+
+.devlab-hfs-card {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	padding: 16px 20px;
+	margin: 0 0 16px;
+}
+
+.devlab-hfs-card__title {
+	display: block;
+	font-size: 14px;
+	font-weight: 600;
+	margin: 0 0 4px;
+}
+
+.devlab-hfs-card .description {
+	margin: 0 0 10px;
+}
+
+.devlab-hfs-field {
+	padding: 12px 0;
+	border-top: 1px solid #f0f0f1;
+}
+
+.devlab-hfs-field label {
+	display: block;
+	margin: 0 0 4px;
+	font-weight: 600;
+}
+
+.devlab-hfs-field input {
+	width: 100%;
+	max-width: 480px;
+}
+
+.devlab-hfs-card .devlab-hfs-field .description {
+	margin: 4px 0 0;
+}
+
+.devlab-hfs-toggles {
+	margin: 8px 0 0;
+}
+
+.devlab-hfs-toggles p {
+	margin: 0 0 14px;
+}
+
+.devlab-hfs-toggles .description {
+	display: block;
+	margin: 2px 0 0 24px;
+}
+
+/* Portfolio box. */
+
+.devlab-hfs-portfolio {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	padding: 16px;
+}
+
+.devlab-hfs-portfolio__title {
+	margin: 0 0 12px;
+	padding: 0;
+	font-size: 14px;
+}
+
+.devlab-hfs-portfolio__icon {
+	flex: 0 0 40px;
+	width: 40px;
+	height: 40px;
+}
+
+.devlab-hfs-portfolio__note {
+	margin: 12px 0 0;
+	color: #646970;
+	font-size: 12px;
+}
+
+/* Featured card. */
+
+.devlab-hfs-feature {
+	margin: 0 0 12px;
+	padding: 14px;
+	background: #f6f9fc;
+	border: 1px solid #2271b1;
+	border-radius: 6px;
+}
+
+.devlab-hfs-feature__headline {
+	margin: 8px 0 4px;
+	font-size: 14px;
+	font-weight: 600;
+	line-height: 1.4;
+}
+
+.devlab-hfs-feature__text {
+	margin: 0 0 12px;
+	color: #50575e;
+	font-size: 12px;
+	line-height: 1.5;
+}
